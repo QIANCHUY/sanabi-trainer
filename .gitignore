@@ -1,0 +1,9 @@
+*.log
+*.user
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
