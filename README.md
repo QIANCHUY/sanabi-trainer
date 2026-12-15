@@ -11,7 +11,8 @@
 
 ## 下载
 
-仓库中直接提供编译好的程序：[dist/闪避刺客修改器.exe](dist/闪避刺客修改器.exe)
+- **GitHub Releases（推荐）**：[v1.1 下载](https://github.com/QIANCHUY/sanabi-trainer/releases/tag/v1.1)
+- **仓库内文件**：[dist/闪避刺客修改器.exe](dist/闪避刺客修改器.exe)
 
 ## 功能
 
